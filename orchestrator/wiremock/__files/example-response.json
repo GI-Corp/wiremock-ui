@@ -1,0 +1,12 @@
+{
+  "message": "This is a static response file",
+  "data": {
+    "id": 123,
+    "name": "Sample Data",
+    "active": true
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "generated": "{{now}}"
+  }
+}
